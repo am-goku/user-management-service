@@ -1,0 +1,47 @@
+# ================================
+# Docker Ignore File
+# ================================
+
+# Dependencies
+node_modules/
+
+# Git
+.git/
+.gitignore
+
+# Environment files (use Docker env instead)
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Test files
+*.test.js
+*.spec.js
+src/tests/
+
+# Documentation
+README.md
+docs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
